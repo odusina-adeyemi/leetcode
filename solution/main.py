@@ -8,6 +8,8 @@ import urllib3
 
 from util import *
 
+import utils.transport
+import utils.session
 urllib3.disable_warnings()
 
 user_agent = (
